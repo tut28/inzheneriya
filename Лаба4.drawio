@@ -1,0 +1,58 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="vLgtX55pNYTFgtfTIYTf">
+    <mxGraphModel dx="1493" dy="814" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="WsmgvkiKx15K_eXSEnWa-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="160" width="310" x="259" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="WsmgvkiKx15K_eXSEnWa-2" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="70" y="430" as="sourcePoint" />
+            <mxPoint x="260" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WsmgvkiKx15K_eXSEnWa-3" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="WsmgvkiKx15K_eXSEnWa-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="414" y="640" as="sourcePoint" />
+            <mxPoint x="410" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WsmgvkiKx15K_eXSEnWa-4" edge="1" parent="1" source="WsmgvkiKx15K_eXSEnWa-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="780" y="430" as="sourcePoint" />
+            <mxPoint x="790" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WsmgvkiKx15K_eXSEnWa-5" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="WsmgvkiKx15K_eXSEnWa-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="414" y="230" as="sourcePoint" />
+            <mxPoint x="390" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WsmgvkiKx15K_eXSEnWa-6" parent="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 19px;&quot;&gt;Обработать введенное число&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="280" x="280" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="WsmgvkiKx15K_eXSEnWa-7" parent="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Введенное число х&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="160" x="60" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="WsmgvkiKx15K_eXSEnWa-8" parent="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;Правило: если х = 0 - сообщить; иначе вычислить 2х&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="341" x="259" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="WsmgvkiKx15K_eXSEnWa-9" parent="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;2х&amp;nbsp;(если x ≠ 0) или сообщение о нуле&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="200" x="590" y="361" as="geometry" />
+        </mxCell>
+        <mxCell id="WsmgvkiKx15K_eXSEnWa-10" parent="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Пользователь. форма ввода. программа&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="322" x="268" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="WsmgvkiKx15K_eXSEnWa-11" parent="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;IDEF0 Контекстная диаграмма (Обработка введеного числа)&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="550" x="170" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="WsmgvkiKx15K_eXSEnWa-12" parent="1" style="text;strokeColor=default;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;Выбрана модель обработки числа, потому что её алгоритм и основные части описаны в предыдущих лабораторных. IDEF0 подходит, чтобы кратко показать входные данные, правило обработки, используемые средства и результат работы программы.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="160" width="600" x="40" y="780" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,115 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="5EtUKgcu_2vHjrlnCZkq">
+    <mxGraphModel dx="2146" dy="1171" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=27;fontColor=#292e35;fontStyle=1;spacing=0;" value="Диаграмма классов — модель 1.2" vertex="1">
+          <mxGeometry height="58" width="1180" x="145" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-2" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#414851;strokeWidth=1.5;shadow=0;" value="" vertex="1">
+          <mxGeometry height="273" width="335" x="140" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-3" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#414851;strokeWidth=1.45;endArrow=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140" y="443" as="sourcePoint" />
+            <mxPoint x="475" y="443" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-4" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#414851;strokeWidth=1.45;endArrow=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140" y="503" as="sourcePoint" />
+            <mxPoint x="475" y="503" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-5" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=22;fontColor=#292e35;fontStyle=1;spacing=0;" value="Пользователь" vertex="1">
+          <mxGeometry height="36" width="315" x="150" y="398" as="geometry" />
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-6" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=17;fontColor=#292e35;fontStyle=0;spacing=0;" value="+ ввестиЧисло()" vertex="1">
+          <mxGeometry height="30" width="299" x="158" y="514" as="geometry" />
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-7" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=17;fontColor=#292e35;fontStyle=0;spacing=0;" value="+ получитьРезультат()" vertex="1">
+          <mxGeometry height="30" width="299" x="158" y="544" as="geometry" />
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-8" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#414851;strokeWidth=1.5;shadow=0;" value="" vertex="1">
+          <mxGeometry height="316" width="335" x="564" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-9" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#414851;strokeWidth=1.45;endArrow=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="564" y="443" as="sourcePoint" />
+            <mxPoint x="899" y="443" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-10" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#414851;strokeWidth=1.45;endArrow=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="564" y="548" as="sourcePoint" />
+            <mxPoint x="899" y="548" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-11" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=22;fontColor=#292e35;fontStyle=1;spacing=0;" value="Форма ввода" vertex="1">
+          <mxGeometry height="36" width="315" x="574" y="398" as="geometry" />
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-12" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=16;fontColor=#292e35;fontStyle=0;spacing=0;" value="- число: число" vertex="1">
+          <mxGeometry height="30" width="299" x="582" y="454" as="geometry" />
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-13" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=16;fontColor=#292e35;fontStyle=0;spacing=0;" value="- результат: число" vertex="1">
+          <mxGeometry height="30" width="299" x="582" y="484" as="geometry" />
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-14" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=17;fontColor=#292e35;fontStyle=0;spacing=0;" value="+ получитьЧисло()" vertex="1">
+          <mxGeometry height="30" width="299" x="582" y="559" as="geometry" />
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-15" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=17;fontColor=#292e35;fontStyle=0;spacing=0;" value="+ показатьРезультат()" vertex="1">
+          <mxGeometry height="30" width="299" x="582" y="589" as="geometry" />
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-16" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=17;fontColor=#292e35;fontStyle=0;spacing=0;" value="+ показатьСообщение0()" vertex="1">
+          <mxGeometry height="30" width="299" x="582" y="619" as="geometry" />
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-17" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#414851;strokeWidth=1.5;shadow=0;" value="" vertex="1">
+          <mxGeometry height="273" width="340" x="987" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-18" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#414851;strokeWidth=1.45;endArrow=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="987" y="443" as="sourcePoint" />
+            <mxPoint x="1327" y="443" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-19" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#414851;strokeWidth=1.45;endArrow=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="987" y="503" as="sourcePoint" />
+            <mxPoint x="1327" y="503" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-20" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=22;fontColor=#292e35;fontStyle=1;spacing=0;" value="Программа" vertex="1">
+          <mxGeometry height="36" width="320" x="997" y="398" as="geometry" />
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-21" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=17;fontColor=#292e35;fontStyle=0;spacing=0;" value="+ проверитьЧисло(x)" vertex="1">
+          <mxGeometry height="30" width="304" x="1005" y="514" as="geometry" />
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-22" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=17;fontColor=#292e35;fontStyle=0;spacing=0;" value="+ удвоитьЧисло(x)" vertex="1">
+          <mxGeometry height="30" width="304" x="1005" y="544" as="geometry" />
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-23" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=17;fontColor=#292e35;fontStyle=0;spacing=0;" value="+ сформироватьОтвет(x)" vertex="1">
+          <mxGeometry height="30" width="304" x="1005" y="574" as="geometry" />
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-24" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#414851;strokeWidth=1.45;endArrow=open;endFill=0;endSize=10;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="475" y="528" as="sourcePoint" />
+            <mxPoint x="564" y="528" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-25" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=16;fontColor=#292e35;fontStyle=0;spacing=0;" value="ввод" vertex="1">
+          <mxGeometry height="28" width="95" x="475" y="487" as="geometry" />
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-26" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#414851;strokeWidth=1.45;endArrow=open;endFill=0;endSize=10;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="899" y="528" as="sourcePoint" />
+            <mxPoint x="987" y="528" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="33KAKc_FJ2Dps9LGBLnv-27" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=16;fontColor=#292e35;fontStyle=0;spacing=0;" value="вызов" vertex="1">
+          <mxGeometry height="28" width="100" x="893" y="487" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

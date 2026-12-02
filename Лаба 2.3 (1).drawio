@@ -1,0 +1,97 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="D_OaDkfgMinYjDez8w-a">
+    <mxGraphModel dx="2320" dy="823" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="77aldbydvZwMMUzDNeC0-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;Студент&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="79" x="130" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="77aldbydvZwMMUzDNeC0-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;Преподаватель&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="79" x="130" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="77aldbydvZwMMUzDNeC0-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="75" width="170" x="550" y="187.5" as="geometry" />
+        </mxCell>
+        <mxCell id="77aldbydvZwMMUzDNeC0-5" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.database;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="75" width="170" x="560" y="487.5" as="geometry" />
+        </mxCell>
+        <mxCell id="77aldbydvZwMMUzDNeC0-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;:Система&amp;nbsp;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="561" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="77aldbydvZwMMUzDNeC0-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;:База данных&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="170" x="561" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="77aldbydvZwMMUzDNeC0-11" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220" y="240" as="sourcePoint" />
+            <mxPoint x="540" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="77aldbydvZwMMUzDNeC0-12" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="640" y="280" as="sourcePoint" />
+            <mxPoint x="640" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="77aldbydvZwMMUzDNeC0-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 16px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;1: Выдать работу()&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 16px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;8: Поставить баллы()&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="75" width="210" x="-1" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="77aldbydvZwMMUzDNeC0-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;3: Записать ФИО()&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;4:&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;Создать папку()&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="270" x="240" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="77aldbydvZwMMUzDNeC0-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;5: Записать ссылку()&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="160" x="650" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="77aldbydvZwMMUzDNeC0-17" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="170" y="450" as="sourcePoint" />
+            <mxPoint x="170" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="77aldbydvZwMMUzDNeC0-18" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220" y="320" as="sourcePoint" />
+            <mxPoint x="560" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="77aldbydvZwMMUzDNeC0-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;6: Сдать работу()&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="150" x="360" y="336" as="geometry" />
+        </mxCell>
+        <mxCell id="77aldbydvZwMMUzDNeC0-20" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="550" y="530" as="sourcePoint" />
+            <mxPoint x="210" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="77aldbydvZwMMUzDNeC0-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;7: Проверить работу()&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="270" x="255" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="77aldbydvZwMMUzDNeC0-22" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="190" y="150" as="sourcePoint" />
+            <mxPoint x="190" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="77aldbydvZwMMUzDNeC0-23" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="160" y="90" as="sourcePoint" />
+            <mxPoint x="190" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="77aldbydvZwMMUzDNeC0-24" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="160" y="90" as="sourcePoint" />
+            <mxPoint x="160" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="77aldbydvZwMMUzDNeC0-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;2: Получить задание()&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="170" x="105" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="77aldbydvZwMMUzDNeC0-26" parent="1" style="text;whiteSpace=wrap;html=1;align=center;" value="&lt;font style=&quot;font-size: 16px; line-height: 140%;&quot;&gt;&lt;b&gt;Схема диаграммы коммуникации для 1.1&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="356" x="450" y="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,91 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="uYKx7uuvFYx1r2eFHM0a">
+    <mxGraphModel dx="2146" dy="1171" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="QROfNwX9TqQxC9qOBT3V-1" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=27;fontColor=#292e35;fontStyle=1;spacing=0;" value="Диаграмма развертывания — модель 1.1" vertex="1">
+          <mxGeometry height="58" width="1180" x="100" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="QROfNwX9TqQxC9qOBT3V-2" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#414851;strokeWidth=1.8;shadow=0;" value="" vertex="1">
+          <mxGeometry height="263" width="425" x="105" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="QROfNwX9TqQxC9qOBT3V-3" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=18;fontColor=#292e35;fontStyle=1;spacing=0;" value=" Компьютер студента" vertex="1">
+          <mxGeometry height="37" width="391" x="122" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="QROfNwX9TqQxC9qOBT3V-4" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#414851;strokeWidth=1.0;endArrow=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="357" as="sourcePoint" />
+            <mxPoint x="515" y="357" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QROfNwX9TqQxC9qOBT3V-5" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#414851;strokeWidth=1.2;shadow=0;" value="" vertex="1">
+          <mxGeometry height="89" width="311" x="160" y="403" as="geometry" />
+        </mxCell>
+        <mxCell id="QROfNwX9TqQxC9qOBT3V-6" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=16;fontColor=#292e35;fontStyle=0;spacing=0;" value="Работа и ссылка" vertex="1">
+          <mxGeometry height="69" width="287" x="172" y="413" as="geometry" />
+        </mxCell>
+        <mxCell id="QROfNwX9TqQxC9qOBT3V-7" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#414851;strokeWidth=1.8;shadow=0;" value="" vertex="1">
+          <mxGeometry height="263" width="425" x="850" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="QROfNwX9TqQxC9qOBT3V-8" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=18;fontColor=#292e35;fontStyle=1;spacing=0;" value="Компьютер преподавателя" vertex="1">
+          <mxGeometry height="37" width="391" x="867" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="QROfNwX9TqQxC9qOBT3V-9" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#414851;strokeWidth=1.0;endArrow=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="865" y="357" as="sourcePoint" />
+            <mxPoint x="1260" y="357" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QROfNwX9TqQxC9qOBT3V-10" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#414851;strokeWidth=1.2;shadow=0;" value="" vertex="1">
+          <mxGeometry height="89" width="305" x="910" y="403" as="geometry" />
+        </mxCell>
+        <mxCell id="QROfNwX9TqQxC9qOBT3V-11" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=16;fontColor=#292e35;fontStyle=0;spacing=0;" value="Проверка работы" vertex="1">
+          <mxGeometry height="69" width="281" x="922" y="413" as="geometry" />
+        </mxCell>
+        <mxCell id="QROfNwX9TqQxC9qOBT3V-12" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#414851;strokeWidth=1.8;shadow=0;" value="" vertex="1">
+          <mxGeometry height="266" width="557" x="412" y="638" as="geometry" />
+        </mxCell>
+        <mxCell id="QROfNwX9TqQxC9qOBT3V-13" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=18;fontColor=#292e35;fontStyle=1;spacing=0;" value="Облачные сервисы" vertex="1">
+          <mxGeometry height="37" width="523" x="429" y="652" as="geometry" />
+        </mxCell>
+        <mxCell id="QROfNwX9TqQxC9qOBT3V-14" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#414851;strokeWidth=1.0;endArrow=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="427" y="695" as="sourcePoint" />
+            <mxPoint x="954" y="695" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QROfNwX9TqQxC9qOBT3V-15" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#414851;strokeWidth=1.2;shadow=0;" value="" vertex="1">
+          <mxGeometry height="101" width="235" x="445" y="742" as="geometry" />
+        </mxCell>
+        <mxCell id="QROfNwX9TqQxC9qOBT3V-16" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=16;fontColor=#292e35;fontStyle=0;spacing=0;" value="Таблица группы" vertex="1">
+          <mxGeometry height="81" width="211" x="457" y="752" as="geometry" />
+        </mxCell>
+        <mxCell id="QROfNwX9TqQxC9qOBT3V-17" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#414851;strokeWidth=1.2;shadow=0;" value="" vertex="1">
+          <mxGeometry height="101" width="235" x="703" y="742" as="geometry" />
+        </mxCell>
+        <mxCell id="QROfNwX9TqQxC9qOBT3V-18" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=16;fontColor=#292e35;fontStyle=0;spacing=0;" value="Папка с ДВИ" vertex="1">
+          <mxGeometry height="81" width="211" x="715" y="752" as="geometry" />
+        </mxCell>
+        <mxCell id="QROfNwX9TqQxC9qOBT3V-19" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#414851;strokeWidth=1.45;endArrow=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="418" y="563" as="sourcePoint" />
+            <mxPoint x="558" y="638" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QROfNwX9TqQxC9qOBT3V-20" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=16;fontColor=#292e35;fontStyle=0;spacing=0;" value="Интернет" vertex="1">
+          <mxGeometry height="32" width="125" x="490" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="QROfNwX9TqQxC9qOBT3V-21" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=0;strokeColor=#414851;strokeWidth=1.45;endArrow=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="961" y="563" as="sourcePoint" />
+            <mxPoint x="824" y="638" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QROfNwX9TqQxC9qOBT3V-22" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=DejaVu Sans;fontSize=16;fontColor=#292e35;fontStyle=0;spacing=0;" value="Интернет" vertex="1">
+          <mxGeometry height="32" width="127" x="757" y="570" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
